@@ -1,0 +1,40 @@
+# Core testing
+pytest==8.1.1
+pytest-xdist==3.5.0
+pytest-html==4.1.1
+pytest-rerunfailures==13.0
+
+# API testing
+requests==2.31.0
+jsonschema==4.21.1
+pydantic>=2.7.0
+
+# Big Data
+setuptools
+wheel
+cassandra-driver==3.29.3
+confluent-kafka==2.3.0
+# pip install setuptools wheel
+# pip install cassandra-driver --no-build-isolation
+# setuptools
+# wheel
+# cassandra-driver==3.29.3
+
+# Big Data
+# scylla-driver
+# confluent-kafka==2.3.0
+
+# Mock API server
+flask==3.0.2
+
+# AI agents
+groq==0.5.0
+langchain==0.1.16
+langchain-groq==0.1.3
+
+# Storage
+minio==7.2.5
+boto3==1.34.69
+
+# Utilities
+python-dotenv==1.0.1

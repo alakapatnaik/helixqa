@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+
+# Environment variables — never push this to GitHub
+.env
+
+# Python cache
+__pycache__/
+.pytest_cache/
+*.pyc
+*.Pyo 
+
+# Test reports and logs
+reports/
+logs/
+
+
+# Mac system files
+.DS_Store
+
+# Distribution
+*.egg_info/
+dist/
+build/
